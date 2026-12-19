@@ -3,10 +3,14 @@
 Thumbs.db
 
 # Arquivos locais do harness
-.claude/settings.local.json
 .antigravity/
 *.local
 
 # Logs e temporários
 *.log
 .tmp/
+
+# Python e laboratório
+__pycache__/
+*.pyc
+*.db
