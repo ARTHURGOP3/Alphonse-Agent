@@ -187,7 +187,3 @@ Todos os testes usam **apenas código e servidores meus, de laboratório**. Os a
 ```
 
 ---
-
-##  Créditos
-
-Projeto base: [DIO Agent](https://github.com/digitalinnovationone/dio-agent), da [DIO](https://dio.me). A especialização de AppSec foi adicionada sobre ele.
